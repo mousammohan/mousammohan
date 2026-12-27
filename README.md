@@ -8,12 +8,13 @@ I build websites, e-commerce stores and Android apps for businesses — founder 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mousammohan&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9" alt="GitHub stats" />
+<img src="assets/stats-projects.svg" alt="Stats and projects" width="100%" />
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mousammohan&theme=github_dark" alt="GitHub stats" />
 <img height="165" src="https://streak-stats.demolab.com/?user=mousammohan&theme=dark&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950" alt="GitHub streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mousammohan&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" alt="Top languages" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mousammohan&theme=react-dark&hide_border=true&bg_color=0d1117&color=3fb950&line=3fb950&point=ffffff" alt="Contribution activity graph" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mousammohan&theme=github_dark" alt="Repos per language" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mousammohan&theme=github_dark" alt="Most commit language" />
 
 </div>
 
