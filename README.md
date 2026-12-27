@@ -17,7 +17,7 @@ I build websites and Android apps. Mostly I work with React, Next.js, Python and
 
 ## Stats
 
-![Stats and projects](assets/stats-projects.svg)
+![Stats and projects](assets/stats-projects-v2.svg)
 
 ![GitHub streak](https://streak-stats.demolab.com/?user=mousammohan&theme=dark&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950)
 
