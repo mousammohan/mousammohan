@@ -28,9 +28,15 @@ I build websites, e-commerce stores and Android apps for businesses — founder 
 
 More live work: [CÉNTE storefront demo](https://mousammohan.github.io/cente-demo/) · [Ko-Res restaurant site](https://mousammohan.github.io/ko-res/)
 
-## Stack
+## Languages & Stack
 
-React · Next.js · TypeScript · JavaScript · Python · Kotlin · HTML/CSS · Tailwind CSS · Framer Motion · GSAP · Supabase · Cloudflare · Shopify · SQL · Git · Figma
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,tailwind,python,kotlin,android,supabase,cloudflare,shopify,postgres,git,github,figma&perline=9&theme=dark" alt="Languages and stack" />
+
+</div>
+
+React · Next.js · TypeScript · JavaScript · Python · Kotlin · Android · HTML/CSS · Tailwind CSS · Framer Motion · GSAP · Supabase · PostgreSQL · Cloudflare · Shopify · SQL · Git · GitHub · Figma
 
 HackerRank certified: Frontend Developer (React), SQL (Advanced).
 
