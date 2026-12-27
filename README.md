@@ -10,6 +10,7 @@ Self-taught in design and code, learning by shipping real projects.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mousam-mohan-0412402a4)
 [![Instagram](https://img.shields.io/badge/Instagram-@in.basestudios-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/in.basestudios/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-mousammohan-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/mousammohan/)
+[![Instagram](https://img.shields.io/badge/Instagram-@mousxxm-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mousxxm/)
 [![Base Studios](https://img.shields.io/badge/Base%20Studios-Website-111111?style=for-the-badge)](https://basestudios.netlify.app/)
 
 </div>
