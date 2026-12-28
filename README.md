@@ -64,9 +64,9 @@ Clothing storefront demo with search, filters, wishlist and cart. Built to show 
 
 I solve problems on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/mousammgexi) and LeetCode, and the LeetCode repo above keeps the solutions with tests. On HackerRank I hold the Frontend Developer (React) and SQL (Advanced) certificates.
 
-## Stack
+## Skills
 
-`React` `Next.js` `TypeScript` `JavaScript` `Python` `Kotlin` `AI Agents` `Tailwind CSS` `Supabase` `Shopify` `Git`
+<img src="assets/skills.svg" alt="JavaScript, TypeScript, React, Next.js, Node.js, Python, Kotlin, Tailwind, Three.js, Vite, HTML, CSS, Supabase, Postgres, Shopify, Figma, Git, Vercel, AI Agents and Android" width="100%">
 
 ## Contact
 
