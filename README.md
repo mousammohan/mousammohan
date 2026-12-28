@@ -2,7 +2,7 @@
 
 I run [Base Studios](https://basestudios.netlify.app/), where I design logos and build websites for small businesses. I also build [PayMesh](https://github.com/mousammohan/PayMesh), an Android app for paying by UPI when there is no mobile data.
 
-Most of my work is React and Next.js on the web, Kotlin on Android, and Python when a problem needs it. The projects below are live where a live link is shown, so you can open them and check the work yourself.
+Most of my work is React and Next.js on the web, Kotlin on Android, and Python when a problem needs it. I also build with AI agents and make open-source skills for them, like ShipSafe Skills below. The projects below are live where a live link is shown, so you can open them and check the work yourself.
 
 ## Featured work
 
@@ -66,7 +66,7 @@ I solve problems on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/mousam
 
 ## Stack
 
-`React` `Next.js` `TypeScript` `JavaScript` `Python` `Kotlin` `Tailwind CSS` `Supabase` `Shopify` `Git`
+`React` `Next.js` `TypeScript` `JavaScript` `Python` `Kotlin` `AI Agents` `Tailwind CSS` `Supabase` `Shopify` `Git`
 
 ## Contact
 
