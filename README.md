@@ -62,7 +62,7 @@ Clothing storefront demo with search, filters, wishlist and cart. Built to show 
 
 ## Practice and certificates
 
-I solve problems on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/mousammgexi) and LeetCode, and the LeetCode repo above keeps the solutions with tests. On HackerRank I hold the Frontend Developer (React) and SQL (Advanced) certificates.
+I solve problems on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/mousammgexi) and LeetCode, and the LeetCode repo above keeps the solutions with tests. On [HackerRank](https://www.hackerrank.com/profile/mousammohan13) I hold the Frontend Developer (React) and SQL (Advanced) certificates, a Python 5-star gold badge (rank 31,770, 1,955 points), React 4 stars, SQL 3 stars (410/450 points) and Problem Solving 3 stars. A recent run added 100 accepted practice problems across Python (86), SQL (4) and Linux Shell (10).
 
 ## Skills
 
