@@ -62,7 +62,56 @@ Clothing storefront demo with search, filters, wishlist and cart. Built to show 
 
 ## Practice and certificates
 
-I solve problems on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/mousammgexi) and LeetCode, and the LeetCode repo above keeps the solutions with tests. On [HackerRank](https://www.hackerrank.com/profile/mousammohan13) I hold the Frontend Developer (React) and SQL (Advanced) certificates, a Python 5-star gold badge (rank 31,770, 1,955 points), React 4 stars, SQL 3 stars (410/450 points) and Problem Solving 3 stars. A recent run added 100 accepted practice problems across Python (86), SQL (4) and Linux Shell (10).
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<a href="https://www.hackerrank.com/profile/mousammohan13"><img src="https://img.shields.io/badge/Python-5--star%20Gold-FFC107?style=for-the-badge&logo=python&logoColor=black" alt="HackerRank Python 5-star Gold badge"></a>
+
+**HackerRank Python — 5-star Gold**
+
+Rank 31,770 · 1,955 points
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<a href="https://www.hackerrank.com/profile/mousammohan13"><img src="https://img.shields.io/badge/React-4--star-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="HackerRank React 4-star badge"></a>
+
+**HackerRank React — 4 stars**
+
+Frontend Developer (React) certificate
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<a href="https://www.hackerrank.com/profile/mousammohan13"><img src="https://img.shields.io/badge/SQL-3--star-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="HackerRank SQL 3-star badge"></a>
+
+**HackerRank SQL — 3 stars**
+
+410/450 points · SQL (Advanced) certificate
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<a href="https://www.hackerrank.com/profile/mousammohan13"><img src="https://img.shields.io/badge/Problem%20Solving-3--star-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank Problem Solving 3-star badge"></a>
+
+**HackerRank Problem Solving — 3 stars**
+
+100 accepted practice problems: Python 86 · SQL 4 · Linux Shell 10
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.hackerrank.com/profile/mousammohan13"><img src="https://img.shields.io/badge/Certificate-Frontend%20Developer%20(React)-0A66C2?style=for-the-badge" alt="Frontend Developer React certificate"></a>
+<a href="https://www.hackerrank.com/profile/mousammohan13"><img src="https://img.shields.io/badge/Certificate-SQL%20Advanced-0A66C2?style=for-the-badge" alt="SQL Advanced certificate"></a>
+<a href="https://www.hackerrank.com/profile/mousammohan13"><img src="https://img.shields.io/badge/100%20Accepted-Python%2086%20%C2%B7%20SQL%204%20%C2%B7%20Shell%2010-111111?style=for-the-badge&logo=hackerrank&logoColor=white" alt="100 accepted HackerRank practice problems"></a>
+</p>
+
+I solve problems on [GeeksforGeeks](https://www.geeksforgeeks.org/profile/mousammgexi) and LeetCode, and the LeetCode repo above keeps the solutions with tests.
 
 ## Skills
 
